@@ -7,7 +7,7 @@ Use buienalarm or my_buienalarm as the trigger and the message to say.
 It triggers by every change every 5 minutes and stops when there is no rain or less then 1mm expecting
 Fill <je_plaats> with the sensor entity id you are using and "media_player.speakers" with the entity id of you speaker speaker
 
-"""
+```
 alias: Melding buienalarm
 description: "Melding verwachte duur regen op speaker via buienalarm"
 triggers:
@@ -41,4 +41,4 @@ actions:
         volume: +10%
     action: tts.say
 mode: single
-"""
+```
