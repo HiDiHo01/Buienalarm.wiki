@@ -5,7 +5,7 @@ Melding speaker TTS automation example
 Use Edge TTS to speak out a rain message when expecting more then 1mm rain and when speakers are not playing anything
 Use buienalarm or my_buienalarm as the trigger and the message to say.
 It triggers by every change every 5 minutes and stops when there is no rain or less then 1mm expecting
-Fill <je_plaats> with the sensor entity id you are using and "media_player.speakers" with the entity id of you speaker speaker
+Fill <je_plaats> with the sensor entity id you are using and "media_player.speakers" with the entity id of your speaker
 
 ```
 alias: Melding buienalarm
